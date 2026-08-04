@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Paraguai Price",
+  "version": "5.1.0",
+  "description": "Compare preços entre lojas do Brasil, Paraguai e outros países, com conversão de moeda. Widget flutuante em qualquer página.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["https://api.gumroad.com/*"],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Mostrar/ocultar o Paraguai Price"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
