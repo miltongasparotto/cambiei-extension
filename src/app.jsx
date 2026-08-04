@@ -2112,7 +2112,7 @@ function App({ onCollapse }) {
       <style>{styles}</style>
       <div className="shell">
         <div className="topbar">
-          <div className="topbar-title">Paraguai<span> Price</span></div>
+          <div className="topbar-title">Cambiei<span> - compare e converta</span></div>
           <div className="topbar-actions">
             <div className="icon-round" onClick={() => setTab("conv")}
               style={{fontSize:12,fontWeight:700,color:"#fff",width:"auto",padding:"0 10px",borderRadius:20,cursor:"pointer"}}>

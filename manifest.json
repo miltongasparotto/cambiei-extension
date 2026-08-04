@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Paraguai Price",
+  "name": "Cambiei",
   "version": "5.1.0",
-  "description": "Compare preços entre lojas do Brasil, Paraguai e outros países, com conversão de moeda. Widget flutuante em qualquer página.",
+  "description": "Compare preços de qualquer loja, com conversão de moeda entre países.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -16,7 +16,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "Mostrar/ocultar o Paraguai Price"
+    "default_title": "Mostrar/ocultar o Cambiei"
   },
   "content_scripts": [
     {
